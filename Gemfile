@@ -10,7 +10,7 @@ gem "propshaft"
 # SQLite for development and tests: no database server to install
 gem "sqlite3", ">= 2.1", group: %i[ development test ]
 # PostgreSQL in production: Heroku's disk is wiped on every restart, so SQLite files would be lost
-gem "pg", "~> 1.6", group: :production
+gem "pg", "~> 1.7", group: :production
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
